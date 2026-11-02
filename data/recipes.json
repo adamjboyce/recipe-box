@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-26T21:36:14+00:00",
+ "generated": "2026-11-02T02:35:14+00:00",
  "recipes": [
   {
    "id": "72-hour-pizza-dough",
@@ -772,6 +772,141 @@
      "note": "Scaled to serve 4; use the batch buttons to make more."
     }
    ],
+   "method": "",
+   "alt_methods": [],
+   "extras": {}
+  },
+  {
+   "id": "brat-mushroom-goat-cheese-strata",
+   "title": "Brat, Mushroom and Goat Cheese Strata with Potato Crust",
+   "category": "Mains",
+   "cuisine": "American",
+   "yield": "one {8x8} pan, serves 4",
+   "tags": [
+    "casserole",
+    "meal prep",
+    "leftovers"
+   ],
+   "traits": [],
+   "diet": [],
+   "groups": [
+    {
+     "name": "Bread and custard",
+     "ingredients": [
+      "125 g sliced bread, a few days old, cut into 2 cm cubes (about 4 slices)",
+      "5 large eggs",
+      "120 g heavy cream",
+      "120 g whole milk",
+      "2 g Colman's mustard powder (about 1 tsp), or 8 g prepared Colman's mustard (about 1 1/2 tsp)",
+      "11 g kosher salt",
+      "1.2 g MSG",
+      "2 g black pepper",
+      "2.5 g garlic powder",
+      "1 g dried thyme",
+      "0.3 g nutmeg (a pinch)"
+     ]
+    },
+    {
+     "name": "Potato crust",
+     "ingredients": [
+      "600 g potatoes, russet and yellow mixed (about 1.3 lb)",
+      "45 g butter, melted, plus 8 g for the pan",
+      "10.5 g kosher salt",
+      "1.2 g MSG",
+      "1.5 g black pepper",
+      "2 g garlic powder",
+      "100 g 18 year cheddar, grated, divided (55 g between layers, 45 g over the baked crust)"
+     ]
+    },
+    {
+     "name": "Brussels",
+     "ingredients": [
+      "450 g Brussels sprouts, halved (about 1 lb)",
+      "30 g olive oil",
+      "8 g kosher salt",
+      "0.9 g MSG"
+     ]
+    },
+    {
+     "name": "Brats and mushrooms",
+     "ingredients": [
+      "250 g parboiled brats, sliced into 1 cm coins (about 2 to 3)",
+      "8 g olive oil",
+      "225 g baby bella mushrooms, quartered (one 8 oz pack)",
+      "45 g shallots, sliced (about 1 to 2)",
+      "4.7 g kosher salt",
+      "0.5 g MSG",
+      "1 g black pepper",
+      "15 g tomato paste (about 1 tbsp)",
+      "2 g dried thyme",
+      "30 g chicken stock"
+     ]
+    },
+    {
+     "name": "Filling and top",
+     "ingredients": [
+      "280 g cherry tomatoes, halved (about 1 container)",
+      "5 g kosher salt",
+      "70 g cheddar, grated, divided (40 g in the filling, 30 g on top)",
+      "115 g goat cheese, crumbled, divided (70 g in the filling, 45 g on top) (about 1 log)",
+      "30 g sopressata, thinly sliced (about 10 slices)"
+     ]
+    }
+   ],
+   "steps": [
+    "Heat the oven to 425F.",
+    "Spread the bread cubes on a sheet pan and toast 8 to 10 minutes, until dry and lightly golden.",
+    "If using mustard powder, whisk it into a splash of the milk until smooth.",
+    "Whisk in the eggs, cream, remaining milk, prepared mustard if using, salt, MSG, pepper, garlic powder, thyme and nutmeg.",
+    "Set aside 125 g of the custard. Pour the rest over the toasted bread in a large bowl, press the bread down and let it soak.",
+    "Butter an {8x8} pan with tall sides.",
+    "Slice the potatoes 3 mm thick on a mandoline. Do not rinse.",
+    "Toss the potatoes with the melted butter, salt, MSG, pepper and garlic powder.",
+    "Shingle a third of the potatoes across the bottom of the pan, alternating russet and yellow slices, with the outer row curled up the sides.",
+    "Scatter 25 g of the 18 year cheddar over the layer.",
+    "Shingle another third of the potatoes, then scatter 30 g of the 18 year cheddar over them.",
+    "Shingle the last third of the potatoes and press the whole base down firmly.",
+    "Bake 35 to 45 minutes, until a knife slides through easily and the edges are golden.",
+    "While the base bakes, toss the Brussels with the olive oil, salt and MSG on the sheet pan.",
+    "Roast the Brussels alongside the potatoes for 20 to 25 minutes, until browned.",
+    "Toss the tomatoes with the salt.",
+    "Heat a {large} cast iron skillet over medium-high. Sear the brat coins until browned on both sides, then remove them to a plate.",
+    "Add the olive oil to the skillet. Add the mushrooms and cook without stirring until well browned, then stir and brown the other side.",
+    "Add the shallots, salt, MSG and pepper and cook 3 minutes, until the shallots are soft.",
+    "Add the tomato paste and thyme and cook 2 minutes, until the paste darkens.",
+    "Deglaze with the chicken stock, scraping up the fond, and cook until the liquid is gone.",
+    "When the potato base is done, scatter the remaining 45 g of 18 year cheddar over it while hot. Reduce the oven to 375F.",
+    "Add the brats, mushrooms, Brussels, 40 g cheddar, 70 g goat cheese and most of the tomatoes to the soaked bread and fold together.",
+    "Spread the filling over the potato base and press it down.",
+    "Pour the reserved custard evenly over the top.",
+    "Set the remaining tomato halves cut side up on top. Scatter on the remaining 30 g cheddar and 45 g goat cheese.",
+    "Set the pan on a sheet pan to catch drips. Cover with foil and bake 35 minutes.",
+    "Uncover, lay the sopressata over the top and bake 25 minutes, until the center reaches 160F or a knife in the center comes out without wet custard.",
+    "Tent loosely with foil and rest 20 minutes, uncovering for the last 5 minutes."
+   ],
+   "notes": "Serve with papas arrugadas and mojo, or sour cream with lemon zest.",
+   "nutrition": {
+    "serving": "1/4 of the 8x8 pan, about 620 g (1 of 4)",
+    "servings": 4,
+    "assumptions": "All 39 g of added salt counted plus the sodium in the brats, cheeses, sopressata and bread; all butter and oil counted as staying in the dish. Sides at the table are left out.",
+    "per_serving": {
+     "fat_g": 80,
+     "carbs_g": 62,
+     "fiber_g": 9.5,
+     "sugar_g": 8.5,
+     "calories": 1160,
+     "protein_g": 47,
+     "sat_fat_g": 37,
+     "sodium_mg": 5250,
+     "cholesterol_mg": 410
+    }
+   },
+   "rating": 0,
+   "photos": [],
+   "credit": null,
+   "developed": "2026-10-28",
+   "updated_at": "2026-10-30T14:52:07.187376+00:00",
+   "changes": [],
    "method": "",
    "alt_methods": [],
    "extras": {}
